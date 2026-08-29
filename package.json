@@ -1,0 +1,14 @@
+{
+  "name": "crm-deals-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CRM deals dashboard with a Postgres database and Claude-powered deal analysis.",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.0",
+    "postgres": "^3.4.5"
+  }
+}
